@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hoor Ahmed Hassan — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Hoor Ahmed Hassan</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- About Section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-container">
+        <p id="aboutText"></p>
+      </div>
+    </section>
+
+
+<!-- Skills Section -->
+<section id="skills">
+  <h2>My Skills</h2>
+  <div class="skills">
+    <div class="skill">HTML5</div>
+    <div class="skill">CSS3</div>
+    <div class="skill">JavaScript (ES6+)</div>
+    <div class="skill">React.js</div>
+    <div class="skill">Redux Toolkit</div>
+    <div class="skill">Tailwind CSS</div>
+    <div class="skill">Bootstrap</div>
+    <div class="skill">Responsive Design</div>
+    <div class="skill">RESTful APIs</div>
+    <div class="skill">Git & GitHub</div>
+    <div class="skill">VS Code</div>
+    <div class="skill">Problem Solving</div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section id="services">
+  <h2>My Services</h2>
+  <div class="services">
+    <div class="service slide-left">
+      <h3>Web Design</h3>
+      <p>Creating clean, modern, and user-friendly website layouts that focus on aesthetics and usability.</p>
+    </div>
+
+    <div class="service slide-right">
+      <h3>Frontend Development</h3>
+      <p>Building responsive, dynamic, and fast interfaces using HTML, CSS, JavaScript, and React.</p>
+    </div>
+
+    <div class="service slide-top">
+      <h3>Website Maintenance</h3>
+      <p>Ensuring your website stays updated, optimized, and performs perfectly across all devices.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- Contact Section -->
+<section id="contact">
+  <h2>Contact Me</h2>
+  <div class="contact-container">
+    <div class="contact-card fade-up">
+      <i class="icon">&#128100;</i>
+      <h3>Name</h3>
+      <p>Hoor Ahmed Hassan</p>
+    </div>
+
+    <div class="contact-card fade-up" style="animation-delay: 0.2s;">
+      <i class="icon">&#128222;</i>
+      <h3>Phone</h3>
+      <p><a href="tel:+201143368912">01143368912</a></p>
+    </div>
+
+    <div class="contact-card fade-up" style="animation-delay: 0.4s;">
+      <i class="icon">&#128231;</i>
+      <h3>Email</h3>
+      <p><a href="mailto:hora78095@gmail.com">hora78095@gmail.com</a></p>
+    </div>
+
+    <div class="contact-card fade-up" style="animation-delay: 0.6s;">
+      <i class="icon">&#128279;</i>
+      <h3>LinkedIn</h3>
+      <p>
+        <a href="http://linkedin.com/in/hoor-ahmed-a4b36a347" target="_blank" rel="noopener">
+          linkedin.com/in/hoor-ahmed-a4b36a347
+        </a>
+      </p>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer>
+    © 2025 Hoor Ahmed Hassan — All rights reserved.
+  </footer>
+    <script>
+  const aboutText = `
+I'm Hoor Ahmed Hassan, a Frontend React Developer with a strong passion for creating 
+beautiful, responsive, and interactive web applications.
+
+I specialize in building modern user interfaces using React, JavaScript, HTML, and CSS — 
+always focusing on clean code, pixel-perfect design, and smooth user experience.
+
+I love learning new technologies, improving performance, and turning creative ideas 
+into real digital experiences that make a difference.`;
+
+  const textElement = document.getElementById("aboutText");
+  let i = 0;
+
+  function typeEffect() {
+    if (i < aboutText.length) {
+      textElement.innerHTML += aboutText.charAt(i);
+      i++;
+      setTimeout(typeEffect, 30);
+    }
+  }
+
+  window.addEventListener("load", typeEffect);
+</script>
+
+</body>
+</html>
